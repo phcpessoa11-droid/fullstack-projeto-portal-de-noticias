@@ -4,6 +4,8 @@ Página de um portal de notícias sobre tecnologia, construída com HTML e CSS a
 
 🔗 **[Acesse o projeto online]((https://phcpessoa11-droid.github.io/fullstack-projeto-portal-de-noticias/))**
 
+![Página inicial do Tech News](assets/preview.png)
+
 ## 📋 Sobre o projeto
 
 O **Tech News** reúne notícias sobre temas como Inteligência Artificial, Blockchain, Hologramas, Internet, Vestíveis, Realidade Aumentada e Realidade Virtual.
